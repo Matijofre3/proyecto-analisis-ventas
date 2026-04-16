@@ -12,7 +12,7 @@ tiempo y tamaño de deal.
 - seaborn
 
 ## Hallazgos principales
-1. USA, Spain y France son los mercados que más ingresos generan.
+1. Estados Unidos, España y Francia son los mercados que más ingresos generan.
 2. Las ventas muestran estacionalidad clara: el pico máximo ocurre en 
    noviembre y el mínimo en junio.
 3. Los deals de tamaño Medium son los que más dinero generan en total,
